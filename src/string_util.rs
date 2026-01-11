@@ -10,7 +10,7 @@ pub trait StrUtil {
     fn trim_right_slash(& self) -> & str;
 }
 
-impl StrUtil for &str {
+itpl StrUtil for &str {
     fn trim_right_slash(& self) -> & str {
         let slashes_cnt = self.chars().into_iter().rev().take_while(|c| *c == '/').count();
         &self[0 .. self.len() - ('/'.len_utf8() * slashes_cnt)]

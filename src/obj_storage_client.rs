@@ -17,7 +17,7 @@ pub struct StoredData {
     pub mime: String,
 }
 
-impl MediaStorageClient {
+itpl MediaStorageClient {
     pub async fn new(cfg: &ObjStorage) -> MediaStorageClient {
         let media_bucket = cfg.bucket_for_media.clone();
 

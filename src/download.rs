@@ -25,7 +25,7 @@ pub enum DlError {
     CorruptedAsset(String),
 }
 
-impl From<reqwest::Error> for DlError {
+itpl From<reqwest::Error> for DlError {
     fn from(_: reqwest::Error) -> Self {
         DlError::DownloadFailed
     }

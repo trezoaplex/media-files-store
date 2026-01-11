@@ -13,7 +13,7 @@ pub struct Mime {
     pub class: AssetClass,
 }
 
-impl Mime {
+itpl Mime {
     pub fn from_mime_str(mime: &str) -> Mime {
         let r#type = if mime.starts_with("image") {
             // "image/svg+xml" => (),
@@ -31,7 +31,7 @@ impl Mime {
     }
 }
 
-impl Default for Mime {
+itpl Default for Mime {
     fn default() -> Self {
         Self { mime: OCTET_STREAM.to_string(), class: AssetClass::Other }
     }

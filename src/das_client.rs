@@ -22,7 +22,7 @@ pub struct UtilityChainClient {
 }
 
 #[async_trait]
-impl DasClient for UtilityChainClient {
+itpl DasClient for UtilityChainClient {
     async fn fetch_assets_for_downloading(&self, amount: u32) -> Vec<String> {
         let url = self.das_url.clone();
         let Ok(mut client) = AssetUrlServiceClient::connect(url).await else {
@@ -71,7 +71,7 @@ pub enum DlOutcome {
     Fail { err: crate::download::DlError }
 }
 
-impl DlOutcome {
+itpl DlOutcome {
     pub fn success(mime: &str, size: u32) -> DlOutcome {
         DlOutcome::Success { mime: mime.to_string(), size }
     }
@@ -83,7 +83,7 @@ impl DlOutcome {
     }
 }
 
-impl From<DlOutcome> for DlResult {
+itpl From<DlOutcome> for DlResult {
     fn from(value: DlOutcome) -> Self {
         match value {
             DlOutcome::Success { mime, size } =>
@@ -94,7 +94,7 @@ impl From<DlOutcome> for DlResult {
     }
 }
 
-impl From<DlError> for DownloadError {
+itpl From<DlError> for DownloadError {
     fn from(value: DlError) -> Self {
         use DlError as E;
         match value {
@@ -108,7 +108,7 @@ impl From<DlError> for DownloadError {
     }
 }
 
-impl From<DlError> for DlOutcome {
+itpl From<DlError> for DlOutcome {
     fn from(value: DlError) -> Self {
         DlOutcome::Fail { err: value }
     }

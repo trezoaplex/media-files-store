@@ -5,7 +5,7 @@ use crate::{app_metrics, asset_processing, configs::Settings, das_client::Utilit
 pub struct App {
 }
 
-impl App {
+itpl App {
     /// This is the main assembly point for the media-service application.
     /// In starts the URL fetcher that continuously queries DAS node for new URLs to download,
     /// and HTTP server for providing assets preview images.

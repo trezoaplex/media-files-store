@@ -8,7 +8,7 @@ The flow of assets downloading is following:
 
 ```
 ┌------┐                                                  ╒==========╕
-|Solana|                                                  | INTERNET |
+|Trezoa|                                                  | INTERNET |
 └------┘                                                  ╘==========╛
     │                                                          Λ │
     │1            + - Media service - - - - - - - - - - - - -  │ │6 - - - +
@@ -31,7 +31,7 @@ The flow of assets downloading is following:
 
 Description:
 
-1. The flow starts at the DAS node, when it retrieves another rollup creation from the Solana.
+1. The flow starts at the DAS node, when it retrieves another rollup creation from the Trezoa.
   The DAS note downloads corresponding rollup JSON ands parses it, and saves to the storage (RocksDB)
 2. After parsing and persisting the rollup data, the DAS note takes all the asset URLs from the rollup
   and pushes them to RocksDB-based collection, which serves as a queue for these asset "URLs to be downloaded".

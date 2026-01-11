@@ -89,7 +89,7 @@ async fn get_asset(
 
 struct Resp(String, Body);
 
-impl IntoResponse for Resp {
+itpl IntoResponse for Resp {
     fn into_response(self) -> Response {
         let Resp(mime, body) = self;
         Response::builder()

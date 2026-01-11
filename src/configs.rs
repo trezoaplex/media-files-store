@@ -44,7 +44,7 @@ pub struct AssetProcessorCfg {
     pub file_max_size_bytes: u64,
 }
 
-impl fmt::Debug for ObjStorage {
+itpl fmt::Debug for ObjStorage {
     fn fmt(&self, f: &mut fmt::Formatter<'_>) -> fmt::Result {
         f.debug_struct("ObjStorage")
             .field("region", &self.region)
@@ -67,7 +67,7 @@ pub struct Settings {
     pub env: String,
 }
 
-impl Settings {
+itpl Settings {
     pub fn for_env(env_name: &str) -> Result<Self, ConfigError> {
         Settings::load(Some(env_name), None)
     }
